@@ -1,0 +1,225 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FarmGamify Design System - Kerala Farming Theme
+All colors MUST be HSL. Nature-inspired sustainable farming colors.
+*/
+
+@layer base {
+  :root {
+    /* Base colors */
+    --background: 120 20% 97%;
+    --foreground: 140 40% 15%;
+
+    /* Card components */
+    --card: 0 0% 100%;
+    --card-foreground: 140 40% 15%;
+
+    /* Popover components */
+    --popover: 0 0% 100%;
+    --popover-foreground: 140 40% 15%;
+
+    /* Primary - Kerala Green (coconut/rice green) */
+    --primary: 135 60% 25%;
+    --primary-foreground: 0 0% 98%;
+    --primary-light: 135 45% 35%;
+    --primary-dark: 135 70% 18%;
+
+    /* Secondary - Earthy Brown (soil/wood) */
+    --secondary: 30 25% 85%;
+    --secondary-foreground: 30 50% 20%;
+
+    /* Muted colors */
+    --muted: 120 15% 92%;
+    --muted-foreground: 140 20% 45%;
+
+    /* Accent - Golden (rice/harvest) */
+    --accent: 45 85% 70%;
+    --accent-foreground: 45 100% 15%;
+
+    /* Status colors */
+    --success: 140 70% 35%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* UI elements */
+    --border: 120 20% 88%;
+    --input: 120 20% 95%;
+    --ring: 135 60% 25%;
+
+    /* Gamification colors */
+    --badge-bronze: 25 80% 55%;
+    --badge-silver: 0 0% 70%;
+    --badge-gold: 45 100% 50%;
+    --points: 135 60% 45%;
+    --level: 45 85% 55%;
+
+    /* Kerala-inspired gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(135, 60%, 25%), hsl(135, 45%, 35%));
+    --gradient-success: linear-gradient(135deg, hsl(140, 70%, 35%), hsl(140, 60%, 45%));
+    --gradient-harvest: linear-gradient(135deg, hsl(45, 85%, 70%), hsl(38, 92%, 50%));
+    --gradient-nature: linear-gradient(135deg, hsl(135, 60%, 25%), hsl(120, 50%, 40%));
+    --gradient-hero: linear-gradient(135deg, hsla(135, 60%, 25%, 0.9), hsla(140, 70%, 35%, 0.8));
+
+    /* Shadows with nature theme */
+    --shadow-sm: 0 1px 2px hsla(140, 40%, 15%, 0.05);
+    --shadow-md: 0 4px 6px hsla(140, 40%, 15%, 0.1);
+    --shadow-lg: 0 10px 15px hsla(140, 40%, 15%, 0.1);
+    --shadow-xl: 0 20px 25px hsla(140, 40%, 15%, 0.1);
+    --shadow-nature: 0 8px 32px hsla(135, 60%, 25%, 0.15);
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark theme for evening farming */
+    --background: 140 30% 8%;
+    --foreground: 120 20% 95%;
+
+    --card: 140 25% 12%;
+    --card-foreground: 120 20% 95%;
+
+    --popover: 140 25% 12%;
+    --popover-foreground: 120 20% 95%;
+
+    --primary: 135 50% 55%;
+    --primary-foreground: 140 30% 8%;
+    --primary-light: 135 45% 65%;
+    --primary-dark: 135 60% 45%;
+
+    --secondary: 30 15% 20%;
+    --secondary-foreground: 120 20% 90%;
+
+    --muted: 140 20% 15%;
+    --muted-foreground: 120 15% 65%;
+
+    --accent: 45 80% 60%;
+    --accent-foreground: 140 30% 8%;
+
+    --success: 140 60% 50%;
+    --warning: 38 85% 55%;
+    --destructive: 0 75% 55%;
+
+    --border: 140 20% 20%;
+    --input: 140 20% 18%;
+    --ring: 135 50% 55%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(135, 50%, 55%), hsl(135, 45%, 65%));
+    --gradient-success: linear-gradient(135deg, hsl(140, 60%, 50%), hsl(140, 55%, 60%));
+    --gradient-harvest: linear-gradient(135deg, hsl(45, 80%, 60%), hsl(38, 85%, 55%));
+    --gradient-nature: linear-gradient(135deg, hsl(135, 50%, 55%), hsl(120, 45%, 50%));
+    --gradient-hero: linear-gradient(135deg, hsla(135, 50%, 55%, 0.9), hsla(140, 60%, 50%, 0.8));
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold tracking-tight;
+  }
+
+  .hero-text {
+    @apply bg-gradient-to-r from-primary to-success bg-clip-text text-transparent;
+  }
+
+  .nature-gradient {
+    background: var(--gradient-nature);
+  }
+
+  .harvest-gradient {
+    background: var(--gradient-harvest);
+  }
+
+  .success-gradient {
+    background: var(--gradient-success);
+  }
+
+  .floating-animation {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .pulse-nature {
+    animation: pulse-nature 2s ease-in-out infinite;
+  }
+
+  .shimmer {
+    background: linear-gradient(
+      110deg,
+      hsla(135, 60%, 25%, 0.1) 0%,
+      hsla(135, 60%, 25%, 0.3) 50%,
+      hsla(135, 60%, 25%, 0.1) 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 2s ease-in-out infinite;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse-nature {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Utility classes for gamification */
+.badge-glow {
+  box-shadow: 0 0 20px hsla(45, 100%, 50%, 0.3);
+}
+
+.success-glow {
+  box-shadow: 0 0 20px hsla(140, 70%, 35%, 0.3);
+}
+
+.points-counter {
+  background: var(--gradient-harvest);
+  @apply text-white font-bold;
+}
+
+.level-badge {
+  background: var(--gradient-success);
+  @apply text-white font-semibold;
+}
